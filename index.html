@@ -465,7 +465,9 @@ window.LAODENIM_CONFIG = {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .td, .td * { transition: none !important; animation: none !important; }
+  .td, .td * { animation: none !important; }
+  .td * { transition: none !important; }
+  .td .shoe { transition: opacity .5s ease !important; }
   .td-ready .rv:not(.in) { opacity: 1; transform: none; }
 }
 </style></head><body>
